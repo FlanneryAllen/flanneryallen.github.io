@@ -309,3 +309,4 @@ html body .hero:has(.page-desc + .page-desc) .page-desc { max-width: 760px !impo
 
 /* Homepage drawer buttons always sit on the right */
 html body .tl-artifact-footer .tl-artifact-link { margin-left: auto; }
+html body .link-row .cs-link { margin-left: auto; }
