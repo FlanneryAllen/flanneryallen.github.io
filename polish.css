@@ -297,3 +297,12 @@ html body .era-hl:hover { color: var(--ink-pink); }
 
 /* About: thin pink line on one line */
 html body p.about-intro { font-size: clamp(18px, 1.72vw, 25px) !important; }
+
+/* No orphans, no lopsided headlines */
+html body p, html body li, html body .cs-subhead, html body .page-desc { text-wrap: pretty; }
+html body .hero-title, html body .cs-title, html body .patent-title, html body .section-heading,
+html body .featured-title, html body .zing-title, html body .strategy-title, html body .mw-title,
+html body .tl-question, html body .hero-sub, html body .about-title { text-wrap: balance; }
+/* Prototypes intro reads as one thought */
+html body .hero .page-desc + .page-desc { margin-top: -6px; }
+html body .hero:has(.page-desc + .page-desc) .page-desc { max-width: 760px !important; }
