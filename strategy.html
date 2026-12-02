@@ -92,9 +92,15 @@
           <div class="philosophy-box">
             <div class="philosophy-header">Sound Bites That Stuck</div>
             <div class="philosophy-content">
-              <p><strong>"When it comes to AI, a trusted business partner is needed as much as an algorithm."</strong></p>
+              <div class="sb-pair">
+                <div class="sb-col"><span class="sb-label">My line, in the guide</span><p><strong>"When it comes to AI, a trusted business partner is needed as much as an algorithm."</strong></p></div>
+                <div class="sb-arrow">&rarr;</div>
+                <div class="sb-col"><span class="sb-label">On cisco.com/ai</span><p><strong>"AI relies on trust as much as it relies on an algorithm."</strong></p></div>
+              </div>
               <p><strong>"Grounded doesn't mean we're not groundbreaking."</strong></p>
-              <p><strong>"Responsible AI isn't a campaign, it's a commitment."</strong></p>
+              <p><strong>"Where security meets the network, Cisco shines."</strong></p>
+              <p class="sb-src">All three from the final AI messaging guide for Global Corporate Communications, January 2024.</p>
+              <p class="sb-moment"><strong>"Cisco was made for this moment."</strong> <span>The line I said in meeting after meeting, from my first AI concepts in April 2023.</span></p>
             </div>
           </div>
 
@@ -125,7 +131,7 @@
                 <p>The future will be one of <em>compounding intelligence</em>.</p>
               </div>
             </details>
-            <div class="origin-doc-footer">The internal document that became Cisco's public AI narrative</div>
+            <div class="origin-doc-footer">Unofficial, but widely shared throughout comms. Where the thinking started.</div>
           </div>
 
         </div>
@@ -1067,6 +1073,16 @@
     font-weight: 600;
     color: var(--text);
   }
+
+
+  .julie-page .sb-pair { display:grid; grid-template-columns:1fr auto 1fr; gap:16px; align-items:center; padding:16px; margin-bottom:20px; background:rgba(255,74,150,0.07); border-left:3px solid var(--magenta); }
+  .julie-page .sb-pair p { margin:6px 0 0; font-size:15px; }
+  .julie-page .sb-label { font-size:10px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--magenta); }
+  .julie-page .sb-arrow { font-size:22px; color:var(--magenta); }
+  .julie-page .philosophy-content p.sb-src { font-size:11px; font-style:italic; color:var(--text-faint); }
+  .julie-page .sb-moment { padding-top:16px; border-top:1px solid var(--card-line); }
+  .julie-page .sb-moment span { display:block; margin-top:4px; font-size:12px; color:var(--text-faint); }
+  @media (max-width:640px){ .julie-page .sb-pair{grid-template-columns:1fr;} .julie-page .sb-arrow{transform:rotate(90deg);justify-self:start;} }
 
   /* Artifacts */
   .julie-page .cs-artifact {
