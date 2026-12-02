@@ -306,3 +306,6 @@ html body .tl-question, html body .hero-sub, html body .about-title { text-wrap:
 /* Prototypes intro reads as one thought */
 html body .hero .page-desc + .page-desc { margin-top: -6px; }
 html body .hero:has(.page-desc + .page-desc) .page-desc { max-width: 760px !important; }
+
+/* Homepage drawer buttons always sit on the right */
+html body .tl-artifact-footer .tl-artifact-link { margin-left: auto; }
