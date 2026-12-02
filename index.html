@@ -985,6 +985,7 @@
     text-transform: uppercase;
   }
 
+  .tl-artifact-img.is-triptych {
     height: auto;
     background: transparent;
     display: grid;
@@ -1005,6 +1006,19 @@
     object-fit: cover;
     object-position: top center;
     display: block;
+  }
+  .tl-artifact-img.is-triptych .tl-roster { background: #2f2d2a; display: flex; align-items: center; }
+  .tl-roster-in { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+  .tl-roster-k { font-size: 9px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--magenta); margin-top: 6px; }
+  .tl-roster-big { font-family: var(--display); font-size: clamp(15px, 1.5vw, 21px); line-height: 1.22; color: #f3f1ec; text-transform: uppercase; }
+  .tl-roster-sm { font-size: 13px; font-weight: 600; line-height: 1.5; color: rgba(243,241,236,0.78); }
+  .tl-artifact-img.is-triptych.tl-agency { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr); }
+  .tl-artifact-img.is-triptych.tl-agency .tl-triptych-cell { aspect-ratio: auto; height: 280px; }
+  @media (max-width: 760px) {
+    .tl-artifact-img.is-triptych.tl-agency { grid-template-columns: 1fr 1fr !important; }
+    .tl-artifact-img.is-triptych.tl-agency .tl-roster { grid-column: 1 / -1; height: auto !important; }
+    .tl-artifact-img.is-triptych.tl-agency .tl-triptych-cell { height: 170px; aspect-ratio: auto !important; }
+    .tl-roster-in { padding: 20px 18px 22px; }
   }
   .tl-artifact-img.is-triptych .tl-triptych-caption {
     position: absolute;
@@ -1556,7 +1570,7 @@
       <div class="tl-item">
         <div class="tl-date-col"><span class="tl-tag">Agency</span></div>
         <div class="tl-line-col"><div class="tl-dot"></div><div class="tl-line"></div></div>
-        <div class="tl-content"><div class="tl-shell"><p class="tl-question">First say it straight. Then say it great.</p><span class="tl-hint">+</span><div class="tl-drawer"><p class="tl-answer">Agency training that never left. Once you nail the truth, you've earned the fun part. Campaigns, experiences, the unexpected.</p><div class="tl-artifact"><div class="tl-artifact-img" style="height: 500px; background: #0a0f1c; overflow: hidden; position: relative;"><img src="jcp_screenshot2.png" alt="Agency Portfolio - JCPenney Campaign" class="no-lightbox" style="width: 100%; height: auto; object-fit: contain; object-position: center top; pointer-events: none;"/></div><div class="tl-artifact-footer"><span class="tl-artifact-label">Agency Portfolio</span><a class="tl-artifact-link" href="agency.html" target="_blank" rel="noopener noreferrer" >View work &rarr;</a></div></div><span class="tl-close">&#x2212; Close</span></div></div></div>
+        <div class="tl-content"><div class="tl-shell"><p class="tl-question">What if writing looked like more fun?</p><span class="tl-hint">+</span><div class="tl-drawer"><p class="tl-answer">Started off as an Art Director. Decided writing looked like more fun. Became a copywriter at some of the industry's most respected shops. Then opened Zing.</p><div class="tl-artifact"><div class="tl-artifact-img is-triptych tl-agency"><div class="tl-triptych-cell tl-roster"><div class="tl-roster-in"><span class="tl-roster-k">The shops</span><span class="tl-roster-big">Y&amp;R&nbsp;· AKQA&nbsp;· DDB&nbsp;· Goodby&nbsp;· Doner&nbsp;· Riney&nbsp;· Apple Design Studio</span><span class="tl-roster-k">The clients</span><span class="tl-roster-sm">Apple&nbsp;· Land Rover&nbsp;· Mattel&nbsp;· Jaguar&nbsp;· Lincoln&nbsp;· JCPenney&nbsp;· CNET&nbsp;· Palm</span></div></div><div class="tl-triptych-cell"><img src="agency-jcp-endcard.jpg" alt="JCPenney spot end card, when it fits, you feel it" class="no-lightbox" style="object-position: 68% center;"/></div><div class="tl-triptych-cell"><img src="agency-zing-sign.jpg" alt="The Zing sign going up on the old Firestone building" class="no-lightbox" style="object-position: center;"/></div></div><div class="tl-artifact-footer"><span class="tl-artifact-label">Agency Portfolio</span><a class="tl-artifact-link" href="agency.html" target="_blank" rel="noopener noreferrer" >View work &rarr;</a></div></div><span class="tl-close">&#x2212; Close</span></div></div></div>
       </div>
 
       <div class="tl-item">
