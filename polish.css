@@ -34,7 +34,7 @@ html body .about-section { margin-bottom: 18px; }
 html body .about-text { margin-bottom: 0; }
 html body .about-content .about-section:last-of-type { margin-bottom: 40px; }
 
-/* Section titles: pink, one size */
+/* Section titles: charcoal, one size */
 html body .cs-title,
 html body .patent-title,
 html body .section-heading,
@@ -42,12 +42,12 @@ html body .featured-title,
 html body .zing-title,
 html body .strategy-title,
 html body .mw-title {
-  color: var(--magenta) !important;
+  color: var(--text) !important;
   font-size: clamp(32px, 4vw, 56px) !important;
   line-height: 1 !important;
   letter-spacing: -0.02em !important;
 }
-html body .closing-statement { color: var(--magenta) !important; }
+html body .closing-statement { color: var(--text) !important; }
 
 /* Supporting headline under page headline */
 html body .hero-sub {
