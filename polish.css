@@ -294,3 +294,6 @@ html body .era-hl::before {
 }
 html body .era-hl { color: var(--magenta); text-decoration: none; }
 html body .era-hl:hover { color: var(--ink-pink); }
+
+/* About: thin pink line on one line */
+html body p.about-intro { font-size: clamp(18px, 1.72vw, 25px) !important; }
